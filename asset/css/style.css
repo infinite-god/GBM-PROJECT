@@ -1,0 +1,247 @@
+body{
+    background-color: white;
+    background-size: cover;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-right: 20px;
+    padding-left: 20px;
+    align-items: end;
+    height: 30px;
+    font-size: 18px;
+    font-family: Inter, sans-serif;
+    padding-top: 10px;
+    
+}
+aside#text{
+    display: flex;
+    justify-content: space-between;
+}
+header aside#logo img{
+  width: 45%;
+  align-items: end;
+  mix-blend-mode: normal;
+  border-radius: 0;
+  background-color: none;
+  margin-left: 20px;
+  box-shadow: none;
+}
+ul{
+    margin: 0;
+    padding-left: 10px;
+}
+ul li{
+    display: inline-block;
+    margin-right: 70px;
+    gap: 20px;
+}
+.list{
+    text-decoration: none;
+    color: rgb(52, 51, 51);
+}
+.list:hover{
+    color: #1967E7;
+}
+a#login{
+    text-decoration: none;
+    background-color: transparent;
+    padding: 5px 10px;
+    color: #1967e7; 
+       
+}
+button#login{
+    background-color: transparent;
+    border-radius: 30px;
+    padding: 5px 10px;
+    border: 2px solid #1967e7;
+    width: 80px;
+           font-size: 18px;
+    font-family: 'Inter', sans-serif;
+}
+a#signup{
+    text-decoration: none;
+    background-color: transparent;
+    padding: 5px 10px;
+    color:white;    
+}
+button#signup{
+    background-color:#1967e7;
+    color: white;
+    border-radius: 30px;
+    border: 2px solid #1967e7;
+    padding: 5px 10px;
+    width: 105px;
+           font-size: 18px;
+    font-family: Inter, sans-serif;
+    align-content: center;
+}
+section#navigate{
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;  
+    
+    margin-top: 30px;
+}
+div#text{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 24px;
+    display: inline;
+    flex-direction: column;
+    padding-top:30px ;
+    padding-left: 30px;    
+    padding-right: 30px; 
+}
+ h1{
+    text-align: center;
+    font-size: 60px;
+    font-family:Inter, sans-serif ;
+    text-transform: uppercase;
+    margin-bottom:  16px;
+    margin-top: 0;
+}
+span#GBM{
+    color:#1967e7;
+}
+p#gen{
+    margin-bottom: 1px;
+    color: #364153;
+    margin: 0px 0px 40px;
+}
+img{
+    height: auto;
+    width: 1000px;
+      border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+button#more{
+     background-color: transparent;
+    color:#1967e7;
+    border-radius: 30px;
+    border: 1px solid#1967e7;
+    padding: 5px 10px;
+    width: 120px;
+       font-size: 18px;
+    font-family: Inter, sans-serif;
+}
+button#start{
+   background-color:#1967e7;
+    color: white;
+    border-radius: 30px;
+    border: 1px solid #1967e7;
+    padding: 5px 10px;
+    width: 120px;
+           font-size: 18px;
+    font-family: Inter, sans-serif; 
+}
+.start{
+    text-decoration: none;
+    color: white;
+}
+div#button{
+    margin-top: 30px;
+}
+
+
+.main{
+    background-color:#F9FAFB;
+     display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+    padding-left: 0; 
+    padding-right: 0; 
+}
+.fe{
+    align-content: center;
+    justify-content: center;
+}
+.box{
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    
+}
+.h2text{
+    display: block;
+    font-size: 26px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    color: #1E2939;
+}
+.art{
+    padding: 10px;
+    box-sizing: border-box;
+    width: 450px;
+    height: 300px;
+    background-color: #FFFFFF;
+    display: inline-block;
+    justify-content: space-between;
+    gap: 70px;
+    border-radius: 15px;
+    transition: ease;
+    box-shadow: 0 90px 500px rgba(0, 0, 0, 0.08)
+    
+}
+.images{
+    justify-content: center;
+    display: flex; 
+    
+}
+.imagex{
+    width: 60px;
+    border-radius: 0;
+    box-shadow: none;
+    padding-top: 20px;
+}
+.image{
+    border-radius: 0;
+    width: 50px;
+    box-shadow: none;
+    padding-top: 20px;
+}
+.h2{
+    text-align: center;
+    font-size: 25px;
+    font-family: Inter, sans-serif;
+    color:#1E2939;
+
+}
+.p{
+    text-align: center;
+    font-size: 18.5px;
+    font-family: 'inter',sans-serif;
+    color: #334155;
+    
+}
+div#diva{
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px; 
+}
+.arts{
+    padding: 10px;
+    box-sizing: border-box;
+    width: 450px;
+    height: 350px;
+    background-color: #e9e9eb;
+    display: inline-block;
+    justify-content: space-between;
+    gap: 70px;
+    border-radius: 15px;
+    transition: ease;
+    box-shadow: 0 90px 500px rgba(0, 0, 0, 0.08)
+}
+.pic{
+     width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+
+

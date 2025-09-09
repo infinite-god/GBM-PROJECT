@@ -1,0 +1,165 @@
+.loginbody {
+    background-color: #222222;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    display: flex;
+    padding-top: 90px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+main {
+    justify-content: center;
+    align-content: center;
+    display: flex;
+
+}
+
+img {
+    width: 150px;
+    align-items: center;
+}
+
+section#loginsec {
+    width: 600px;
+    height: 470px;
+    margin-top: 20px;
+    background-color: #0C0A09;
+    border: none;
+    box-shadow: 0 0 0 0.2px white; /* fake thin border */
+    border-radius: 15px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+   
+
+}
+div{
+    padding: 20px;
+    padding-top: 0;
+}
+
+    
+
+
+.diverse h2 {
+    font-size: 25px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: Instrument sans,system-ui, sans-serif;
+    margin-bottom: 0;
+    padding-top: 6px;
+}
+.diverse p#eeee{
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-top: 7px;
+    color: rgb(184, 181, 181);
+    font-family: Instrument sans,system-ui, sans-serif;
+
+}
+.formgroup{
+      margin-bottom: 15px; /* spacing between groups */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.label{
+    display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+    width: 100%; 
+  max-width: 520px;
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+}
+.forgot{
+     text-decoration: none;
+    color:#0178BD;
+    font-weight: 600;    
+}
+.forgot:hover{
+      text-decoration: underline;
+    color: #0178BD;
+}
+
+.inputbox{
+    width: 500px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #252322;
+    border: 1px  solid white;
+    color: white;
+    outline: none;
+    padding-left: 20px;
+    padding-right: auto;  
+}
+.inputbox:focus{
+    border-color: #1e90ff ; /* changes border color */
+}
+
+p#emogin{
+    padding-right: 430px;
+    padding-bottom: 4px;
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 15px;
+    font-style: bold;
+    font-weight: 600;
+
+}
+p#emogin1{
+    padding-right: 455px;
+    padding-bottom: 4px;
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 15px;
+    font-weight: 600;
+
+}
+.checkbox-container{
+     display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+  padding-left: 40px;
+  padding-bottom: 10px;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: 600;
+}
+
+button{
+     width: 520px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #1e90ff;
+    color: white;
+    justify-content: center;
+    align-items: center;
+     padding-left: 0;
+    padding-right: auto;
+    margin: 0px 39px;
+    justify-content: center;
+    display: flex;  
+}
+button p{
+    font-size: 17px;
+}
+.signuppage{
+    text-decoration: none;
+    color:#0178BD;
+    font-weight: 600;    
+}
+.signuppage:hover{
+    text-decoration: underline;
+    color: #0178BD;
+}
+p#noaccount{
+    font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
